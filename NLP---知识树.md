@@ -3,11 +3,17 @@
 ## 基本任务
 
 > 文本分类
+
 > 文本匹配
+
 > 序列标注
+
 > 文本生成
+
 ***
-`pip install tensorflow`
+`import tensorflow as tf
+print(tf.__version__)
+`
 
 
 
